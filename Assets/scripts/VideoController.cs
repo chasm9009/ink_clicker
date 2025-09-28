@@ -15,7 +15,7 @@ public class VideoController : MonoBehaviour, IPointerEnterHandler, IPointerExit
         {
             if (videoPlayer.isPlaying)
             {
-                videoPlayer.Stop();
+                videoPlayer.Pause();
                 ChangePlayButtonImage(playImage);
                 return;
             }
